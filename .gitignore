@@ -13,6 +13,10 @@
 # testing
 /coverage
 
+# firebase
+.firebase/
+.firebaserc
+
 # next.js
 /.next/
 /out/
